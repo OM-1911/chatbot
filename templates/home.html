@@ -1,0 +1,97 @@
+<html>
+<head>
+    <title> ProfileAI Chatbot </title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            font-family: Cambria;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            background: white;
+            width: 600px;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0px 10px 25px rgba(0,0,0,0.3);
+            text-align: center;
+        }
+
+        h1 {
+            margin-bottom: 20px;
+            color: #1e3c72;
+        }
+
+        textarea {
+            width: 100%;
+            height: 200px;
+            resize: none;
+            padding: 10px;
+            font-size: 16px;
+            border-radius: 10px;
+            border: 1px solid #ccc;
+            text-align: left;
+        }
+
+        input[type="text"] {
+            width: 70%;
+            padding: 10px;
+            font-size: 16px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        input[type="submit"] {
+            padding: 10px 20px;
+            font-size: 16px;
+            border-radius: 8px;
+            border: none;
+            background-color: #1e3c72;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #16325c;
+        }
+
+        h2 {
+            margin-top: 15px;
+            color: #333;
+            font-size: 18px;
+        }
+    </style>
+
+    <script>
+        function sb()
+        {
+            let chatbox = document.getElementById("chatbox");
+            chatbox.scrollTop = chatbox.scrollHeight;
+        }
+    </script>
+</head>
+
+<body onload="sb()">
+    <div class="container">
+        <h1> ProfileAI ChatBot </h1>
+
+        <form method="POST">
+            <textarea rows="7" cols="70" name="chat" id="chatbox">{{chat}}</textarea>
+
+            <br><br>
+
+            <input type="text" name="qts" placeholder="Enter Question" />
+            <input type="submit" value="Send" />
+        </form>
+
+        <h2> {{ msg }} </h2>
+    </div>
+</body>
+</html>
